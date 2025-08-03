@@ -1,0 +1,8 @@
+[build]
+  functions = "netlify/functions"
+  publish = "build"  # or "dist", depending on your framework
+
+[dev]
+  command = "npm run dev"
+  port = 8888
+  functionsPort = 9999
